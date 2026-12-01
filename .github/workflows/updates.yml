@@ -31,7 +31,7 @@ jobs:
       - run: npm run verify
       - name: Open or update reviewed catalogue PR
         id: pr
-        uses: peter-evans/create-pull-request@v7
+        uses: peter-evans/create-pull-request@v8
         with:
           token: ${{ github.token }}
           branch: codex/plugin-catalogue-updates
