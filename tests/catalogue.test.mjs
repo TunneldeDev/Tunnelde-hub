@@ -7,9 +7,14 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 const record=(await loadRecords())[0];
 test('catalogue generates the unchanged application wire format offline',async()=>{
- const registry=await validateRegistry();assert.equal(registry.version,1);assert.ok(registry.plugins.length>=19);
+ const registry=await validateRegistry();assert.equal(registry.version,1);assert.ok(registry.plugins.length>0);
  assert.equal(registryText(await loadRecords()),await readFile(new URL('../registry.json',import.meta.url),'utf8'));
  assert.throws(()=>registryText([record,record]),/Duplicate/);
+});
+test('retired utilities are absent from catalogue and generated marketplace',async()=>{
+ const removed=['byte-units','csv-to-json','json-formatter','jsonl-log-viewer','text-checksum','timestamp','unicode-inspector','unix-permissions','uuid'];
+ const records=await loadRecords();const registry=await validateRegistry();
+ for(const id of removed){assert.ok(!records.some(record=>record.entry.id===id),id);assert.ok(!registry.plugins.some(entry=>entry.id===id),id);}
 });
 test('source records reject moved URLs, duplicate ids, malformed hashes and mutable tags',()=>{
  for(const patch of [{entry:{...record.entry,id:'../escape'}},{entry:{...record.entry,sha256:'fake'}},{entry:{...record.entry,url:record.entry.url.replace(/(?:plugins-)?v[\d.]+/,'latest')}},{repository:'other/repository'},{unexpected:true}])assert.throws(()=>validateRecord({...record,...patch},record.entry.id));
