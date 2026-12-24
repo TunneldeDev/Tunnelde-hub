@@ -64,6 +64,26 @@
       "sha256": "355c528c0a30b522ad1a9e8e67f9e282c16364833ed208125aa8bf71da44172b"
     },
     {
+      "id": "quick-commands",
+      "name": "Quick Commands",
+      "version": "1.0.0",
+      "description": "Save named shell commands and insert or run them in a chosen SSH terminal.",
+      "author": "TunneldeDev",
+      "runtime": "frontend",
+      "apiVersion": 1,
+      "engines": {
+        "tunnelde": ">=2.12.0"
+      },
+      "tags": [
+        "commands",
+        "developer-tools",
+        "ssh"
+      ],
+      "readme": "# Quick Commands · 快捷命令\n\n[English](https://github.com/TunneldeDev/Tunnelde-plugin-quick-commands/blob/main/README.en-us.md) · [简体中文](https://github.com/TunneldeDev/Tunnelde-plugin-quick-commands/blob/main/README.zh-cn.md)\n\nSave named shell commands in a Tunnelde sidebar, choose a live SSH terminal explicitly, then insert the text or run it with Enter. The plugin stores commands in isolated plugin storage and never reads credentials, files or terminal output.\n\nRequires Tunnelde 2.12.0 or later. The trusted frontend and terminal write permissions require approval before the plugin can run. It does not need Node.js.\n\nRun `npm ci --ignore-scripts`, `npm run build`, `npm run verify`, and `npm run package` to validate and package the plugin. Release ZIPs and SHA-256 metadata are published from immutable version tags.\n\nPermissions: `ui.trusted` loads the sidebar UI; `sessions.read` lists active SSH sessions; `workspace.read` matches them to open terminal tabs; and `ssh.exec` writes the selected command text to the chosen terminal. The plugin never reads passwords, keys, files or terminal output.\n",
+      "url": "https://github.com/TunneldeDev/Tunnelde-plugin-quick-commands/releases/download/v1.0.0/quick-commands-1.0.0.zip",
+      "sha256": "2c39b08bbd4bf44519df4f4370af51944cd6422812d69bcba849ba392b862db9"
+    },
+    {
       "id": "sshfs",
       "name": "SSHFS",
       "version": "2.0.2",

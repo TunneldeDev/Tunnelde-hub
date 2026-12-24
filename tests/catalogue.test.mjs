@@ -4,7 +4,7 @@ import { loadRecords,registryText,validateRecord,validateRegistry } from '../scr
 import { selectRelease,proposedUpdate,updateCatalogue } from '../scripts/update.mjs';
 import { readFile,mkdtemp,writeFile,rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { basename,dirname,join } from 'node:path';
 const record=(await loadRecords())[0];
 test('catalogue generates the unchanged application wire format offline',async()=>{
  const registry=await validateRegistry();assert.equal(registry.version,1);assert.ok(registry.plugins.length>0);
@@ -40,7 +40,7 @@ test('update verifies metadata version, registered release identity and archive 
 test('a failed archive audit leaves the entire catalogue and registry unchanged',async t=>{
  const directory=await mkdtemp(join(tmpdir(),'tunnelde-updates-'));t.after(()=>rm(directory,{recursive:true,force:true}));
  const records=(await loadRecords()).slice(0,2);for(const r of records)await writeFile(join(directory,r.entry.id+'.json'),JSON.stringify(r));
- const target=join(directory,'../'+directory.split('/').at(-1)+'-registry.json');t.after(()=>rm(target,{force:true}));await writeFile(target,'original registry');
+ const target=join(dirname(directory),`${basename(directory)}-registry.json`);t.after(()=>rm(target,{force:true}));await writeFile(target,'original registry');
  const before=await Promise.all(records.map(r=>readFile(join(directory,r.entry.id+'.json'),'utf8')));
  let audits=0;
  const discover=async repository=>[{tag_name:'v99.0.0',assets:[{name:'marketplace.json',browser_download_url:`https://github.com/${repository}/releases/download/v99.0.0/marketplace.json`}]}];
