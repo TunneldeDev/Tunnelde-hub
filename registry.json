@@ -44,6 +44,26 @@
       "sha256": "73f1390b13c906fa68f0b37c024fb0757e89487433ef5089db902aa7e350bc2a"
     },
     {
+      "id": "legacy-icons",
+      "name": "Legacy Application Icons",
+      "version": "1.0.0",
+      "description": "Restores the classic Tunnelde application icon for users who prefer the pre-silver branding.",
+      "author": "TunneldeDev",
+      "runtime": "theme",
+      "apiVersion": 1,
+      "engines": {
+        "tunnelde": ">=0.35.0-beta.1"
+      },
+      "tags": [
+        "appearance",
+        "icons",
+        "legacy"
+      ],
+      "readme": "# Legacy Application Icons\n\nRestore the classic Tunnelde application icon for users who prefer the branding used before\nthe silver icon update. The artwork is copied from Tunnelde commit `7668f001^`, the revision\nimmediately before the silver branding change.\n\nInstall this declarative theme package from the Tunnelde marketplace, a ZIP archive or a local\nfolder. Open **Settings → Appearance → Application icon** and choose **Classic Tunnelde**, or\nopen the plugin details and select the icon there. The selected icon applies to the app window,\nsystem tray, macOS Dock, renderer favicon and in-app branding. The optional **Classic Silver**\npalette is provided for users who want the matching older appearance.\n\nThis package contains no executable code, commands, views or permissions. It does not use Node,\nread user files, make network requests or upload data. The four PNG resources are bounded package\nassets and are validated by the host before use. Removing or disabling the package restores the\nbuilt-in icon while retaining the previous selection for a later reinstall.\n\n## Development\n\nRun `npm ci --ignore-scripts`, `npm run verify` and `npm run package`. The package archive is\npublished as an immutable `vX.Y.Z` release and registered in the Tunnelde Hub with its SHA-256.\n",
+      "url": "https://github.com/TunneldeDev/Tunnelde-plugin-legacy-icons/releases/download/v1.0.0/legacy-icons-1.0.0.zip",
+      "sha256": "a2d0ed1e4f2980f9b659433b31c72ace845406be07ce1b333003c7f853532f94"
+    },
+    {
       "id": "prettier",
       "name": "Prettier - Code Formatter",
       "version": "1.1.2",
