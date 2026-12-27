@@ -45,9 +45,9 @@
     },
     {
       "id": "legacy-icons",
-      "name": "Legacy Application Icons",
-      "version": "1.0.1",
-      "description": "Restores the classic Tunnelde application icon for users who prefer the pre-silver branding.",
+      "name": "Tunnelde Application Icons",
+      "version": "1.0.2",
+      "description": "Application icon collection for Tunnelde, starting with the classic pre-silver branding.",
       "author": "TunneldeDev",
       "runtime": "theme",
       "apiVersion": 1,
@@ -57,11 +57,11 @@
       "tags": [
         "appearance",
         "icons",
-        "legacy"
+        "branding"
       ],
-      "readme": "# Legacy Application Icons\n\nRestore the classic Tunnelde application icon for users who prefer the branding used before\nthe silver icon update. The artwork comes from Tunnelde commit\n`00d5abc21709b8eef58bc39b192f5444e873ccf8`, immediately before the silver branding change.\n\nRequires Tunnelde 2.15.0 or later. Install the package from the marketplace, a ZIP archive or a local\nfolder. Open **Settings → Appearance → Application icon** and choose **Classic Tunnelde**, or\nopen the plugin details and select the icon there. The selected icon applies to the app window,\nsystem tray, macOS Dock, renderer favicon and in-app branding. Desktop shortcuts and installers\nuse the icon shipped with Tunnelde. The package also includes the optional **Classic Silver**\npalette for compatibility with the Hub's theme package validator.\n\nThis package contains no executable code, commands, views or permissions. It does not use Node,\nread user files, make network requests or upload data. The four PNG resources are bounded package\nassets and are validated by the host before use. Removing or disabling the package restores the\nbuilt-in icon while retaining the previous selection for a later reinstall.\n\n## Development\n\nRun `npm ci --ignore-scripts`, `npm run verify` and `npm run package`. The package archive is\npublished as an immutable `vX.Y.Z` release and registered in the Tunnelde Hub with its SHA-256.\n",
-      "url": "https://github.com/TunneldeDev/Tunnelde-plugin-legacy-icons/releases/download/v1.0.1/legacy-icons-1.0.1.zip",
-      "sha256": "ab69e4c48303915c32c94bd5ab3bbc6dd49e52c2abd69b922678a52ee11103b8"
+      "readme": "# Tunnelde Application Icons\n\nTunnelde Application Icons is the collection of optional application icon styles for Tunnelde.\nIt currently includes **Classic Tunnelde**, which restores the classic application icon for users\nwho prefer the branding used before the silver icon update. The artwork comes from Tunnelde commit\n`00d5abc21709b8eef58bc39b192f5444e873ccf8`, immediately before the silver branding change.\n\nRequires Tunnelde 2.15.0 or later. Install the package from the marketplace, a ZIP archive or a local\nfolder. Open **Settings → Appearance → Application icon** and choose **Classic Tunnelde**, or\nopen the plugin details and select the icon there. The selected icon applies to the app window,\nsystem tray, macOS Dock, renderer favicon and in-app branding. Desktop shortcuts and installers\nuse the icon shipped with Tunnelde. The package also includes the optional **Classic Silver**\npalette for compatibility with the Hub's theme package validator.\n\nThis package contains no executable code, commands, views or permissions. It does not use Node,\nread user files, make network requests or upload data. The four PNG resources are bounded package\nassets and are validated by the host before use. Removing or disabling the package restores the\nbuilt-in icon while retaining the previous selection for a later reinstall.\n\n## Development\n\nRun `npm ci --ignore-scripts`, `npm run verify` and `npm run package`. The package archive is\npublished as an immutable `vX.Y.Z` release and registered in the Tunnelde Hub with its SHA-256.\n",
+      "url": "https://github.com/TunneldeDev/Tunnelde-plugin-legacy-icons/releases/download/v1.0.2/legacy-icons-1.0.2.zip",
+      "sha256": "b66c0024ff0052bf8c912cc330cba4ffb531b73b7b3f8efea8e2827281a81ae7"
     },
     {
       "id": "prettier",
