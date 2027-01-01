@@ -4,6 +4,8 @@
 
 Hub accepts catalogue changes. Implement plugin behavior in its registered source repository; start new plugins with [Tunnelde-plugin-template](https://github.com/TunneldeDev/Tunnelde-plugin-template). Protocol documentation and examples live in [Tunnelde-plugin-sdk](https://github.com/TunneldeDev/Tunnelde-plugin-sdk).
 
+See the [Plugin SDK docs](https://docs.tunnelde.dev/en-us/sdk/) for API examples and the [publishing guide](https://plugins.tunnelde.dev/en-us/publish/) for an overview of the steps below.
+
 ## Standard development and release workflow
 
 Use this workflow for all new plugins and subsequent releases. The template is the recommended starting point; existing repositories must provide equivalent build, test, packaging and immutable release checks. Each plugin owns its CI/CD; Hub CI validates the catalogue and published archives.

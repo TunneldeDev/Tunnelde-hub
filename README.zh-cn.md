@@ -4,7 +4,11 @@
 
 [Tunnelde](https://github.com/TunneldeDev/Tunnelde) 的独立插件目录。本仓库分发**经过校验的发布链接**、版本信息和 SHA-256 校验值。插件源码、构建、测试及发布产物均由各自独立仓库维护。
 
-Tunnelde 继续通过以下地址读取保持 v1 格式的 [registry.json](registry.json)：
+[插件市场](https://plugins.tunnelde.dev/zh-cn/) · [官网](https://tunnelde.dev/zh-cn/) · [使用文档](https://docs.tunnelde.dev/zh-cn/)
+
+在网页上浏览[全部插件](https://plugins.tunnelde.dev/zh-cn/plugins/)或[主题](https://plugins.tunnelde.dev/zh-cn/themes/)。在 Tunnelde 中安装前，请先查看[兼容性与权限说明](https://docs.tunnelde.dev/zh-cn/guide/plugins/)。
+
+桌面应用从以下地址读取[插件索引](registry.json)，格式仍为 v1。
 
 ```text
 https://raw.githubusercontent.com/TunneldeDev/Tunnelde-hub/main/registry.json
@@ -12,7 +16,7 @@ https://raw.githubusercontent.com/TunneldeDev/Tunnelde-hub/main/registry.json
 
 ## 开发插件
 
-新插件及后续版本统一遵循[贡献与发布流程](CONTRIBUTING.zh-cn.md)：独立仓库开发和发布，首次通过 PR 收录，后续由更新 PR 审核。
+参考[插件 SDK 文档](https://docs.tunnelde.dev/zh-cn/sdk/)开发插件，按照[发布指南](https://plugins.tunnelde.dev/zh-cn/publish/)在独立仓库发布版本。按照 [Hub 贡献流程](CONTRIBUTING.zh-cn.md)提交首次收录 PR，后续版本由更新工作流发起 PR 供审核。
 
 打开 [Tunnelde-plugin-template](https://github.com/TunneldeDev/Tunnelde-plugin-template)，点击 **Use this template** 创建插件仓库。模板包含初始化工具、最小可用插件、固定版本的 SDK、真实协议测试、可复现打包流程和独立 CI/CD。
 

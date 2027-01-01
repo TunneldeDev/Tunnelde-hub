@@ -4,6 +4,8 @@
 
 所有新插件及后续版本都遵循“独立仓库开发与发布 → Hub 审核收录 → 更新 PR 审核”的流程。Hub 只维护插件索引和经过校验的发布链接。插件代码、构建、测试及发布均由插件自己的仓库负责。
 
+[插件 SDK 文档](https://docs.tunnelde.dev/zh-cn/sdk/)提供 API 示例，[发布指南](https://plugins.tunnelde.dev/zh-cn/publish/)介绍从构建到申请收录的完整流程。
+
 ## 1. 创建并验证插件
 
 推荐在[模板仓库](https://github.com/TunneldeDev/Tunnelde-plugin-template)点击 **Use this template**，然后在创建的仓库中运行：

@@ -4,7 +4,11 @@
 
 The independent plugin directory for [Tunnelde](https://github.com/TunneldeDev/Tunnelde). This repository distributes **verified release links**, versions and SHA-256 checksums. Plugin source, builds, tests and release assets live in independently maintained repositories.
 
-Tunnelde continues to read the same [registry.json](registry.json) v1 catalogue at:
+[Plugin marketplace](https://plugins.tunnelde.dev/en-us/) · [Website](https://tunnelde.dev/en-us/) · [Documentation](https://docs.tunnelde.dev/en-us/)
+
+Browse [all plugins](https://plugins.tunnelde.dev/en-us/plugins/) or [themes](https://plugins.tunnelde.dev/en-us/themes/) on the web. Check [compatibility and permissions](https://docs.tunnelde.dev/en-us/guide/plugins/) before installing in Tunnelde.
+
+The desktop app reads the v1 [registry.json](registry.json) catalogue directly from GitHub.
 
 ```
 https://raw.githubusercontent.com/TunneldeDev/Tunnelde-hub/main/registry.json
@@ -12,7 +16,7 @@ https://raw.githubusercontent.com/TunneldeDev/Tunnelde-hub/main/registry.json
 
 ## Develop a plugin
 
-Follow the [standard contribution and release workflow](CONTRIBUTING.md) for new plugins and subsequent versions: develop and publish independently, register through a PR, then review discovered updates.
+Use the [Plugin SDK docs](https://docs.tunnelde.dev/en-us/sdk/) to build your plugin and the [publishing guide](https://plugins.tunnelde.dev/en-us/publish/) to prepare a release. Follow the [Hub contribution workflow](CONTRIBUTING.md) to register your first release. The update workflow opens pull requests for subsequent releases.
 
 Start with [Tunnelde-plugin-template](https://github.com/TunneldeDev/Tunnelde-plugin-template) → **Use this template**. It includes initialization, a minimal working plugin, pinned SDK, real protocol tests, deterministic packaging and independent CI/CD.
 
